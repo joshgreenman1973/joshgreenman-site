@@ -107,6 +107,10 @@
   "dek": "One front door to 116 maps, trackers, explorers and archives built on New York City’s public data.",
   "title": "New York City, examined"
  },
+ "https://joshgreenman1973.github.io/experiments/nyc-hate-crimes/": {
+  "dek": "Every hate crime the NYPD has confirmed since 2019, by month, motive, precinct, offense and arrest, from the department’s public file.",
+  "title": "Hate crimes in New York City"
+ },
  "https://joshgreenman1973.github.io/experiments/nyc-housing-dashboard/": {
   "dek": "Every New York City Council district and community district, measured by the homes it added since 2010, the income-restricted homes the city financed, and the city’s own 2030 housing targets.",
   "title": "Who builds New York"
