@@ -27,6 +27,10 @@
   "dek": "An organizational chart of the Mamdani administration: 183 appointees arranged by who reports to whom, each linked to its source, with 49 departments that open into their own charts.",
   "title": "The Mamdani administration"
  },
+ "https://joshgreenman1973.github.io/experiments/mamdani-schedules/": {
+  "dek": "Every entry on Mayor Zohran Mamdani’s daily calendars for March through June 2026, transcribed from the pages City & State obtained through a Freedom of Information Law request.",
+  "title": "Mamdani’s calendar, March to June 2026"
+ },
  "https://joshgreenman1973.github.io/experiments/mmr-explorer/": {
   "dek": "Every indicator in New York City’s Mayor’s Management Report, fiscal 2016 through fiscal 2026: explore by topic, compare related indicators, and understand the definitions and sources behind the numbers.",
   "title": "Report card"
@@ -63,6 +67,14 @@
   "dek": "",
   "title": "NYC Traffic Collisions"
  },
+ "https://joshgreenman1973.github.io/experiments/nyc-crime-drop-lab/": {
+  "dek": "Experiment. How far New York City’s homicide, robbery and violent crime rates fell below those of comparable big cities after 1990, estimated with synthetic control methods that can be refitted in the browser.",
+  "title": "New York City crime drop lab (experiment)"
+ },
+ "https://joshgreenman1973.github.io/experiments/nyc-crime-horserace/": {
+  "dek": "Complaints for the seven major felony offenses in New York City, year by year from 1993 to 2025, with 2026 so far.",
+  "title": "In 1993, car theft was New York City’s most common major crime. By 2025 it ranked fourth"
+ },
  "https://joshgreenman1973.github.io/experiments/nyc-crime-story/": {
   "dek": "",
   "title": "The Long Retreat"
@@ -86,6 +98,10 @@
  "https://joshgreenman1973.github.io/experiments/nyc-equivalents/": {
   "dek": "One New York City figure at a time, paired with the country, city, army, structure or fleet somewhere else in the world that comes in at about the same number.",
   "title": "New York City equivalents"
+ },
+ "https://joshgreenman1973.github.io/experiments/nyc-explainer/": {
+  "dek": "An experiment to see how Matt Moog’s Chicago Explainer translates to New York City: 13 issues, who can change them and what each side argues, with a source for every number.",
+  "title": "New York City Explainer"
  },
  "https://joshgreenman1973.github.io/experiments/nyc-fleet-chargers/": {
   "dek": "Every charging site in New York City’s own fleet network, mapped and searchable by address, neighborhood, ZIP code, agency and charger type, with the ones open to the public marked.",
