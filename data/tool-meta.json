@@ -223,6 +223,10 @@
   "dek": "",
   "title": "Two- and three-legged stools"
  },
+ "https://joshgreenman1973.github.io/experiments/what-cities-count/": {
+  "dek": "An 82-item list of what a complete city open data system would track, checked against 31 cities. Where New York has gaps, and where every city does.",
+  "title": "What cities count"
+ },
  "https://joshgreenman1973.github.io/experiments/world-cities-dots/": {
   "dek": "",
   "title": "100 Metro Areas in Dots"
