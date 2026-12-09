@@ -61,7 +61,10 @@ button,input,textarea{font:inherit;color:inherit}
 
 .wrap{max-width:78rem;margin:0 auto;padding:2.5rem clamp(16px,4vw,3.5rem) 4rem}
 .cols{display:grid;grid-template-columns:minmax(0,21rem) minmax(0,1fr);gap:3.5rem}
-.rail{position:sticky;top:1.5rem;align-self:start;max-height:calc(100vh - 3rem);overflow:auto;padding:0 .25rem .5rem 0;scrollbar-width:thin}
+/* The rail sticks at the top when it fits the window. When it is taller, a
+   script sets a negative top so it scrolls with the page until its bottom
+   shows, then sticks there: no second scroll bar. */
+.rail{position:sticky;top:1.5rem;align-self:start;padding:0 .25rem .5rem 0}
 
 /* ---------- rail ---------- */
 .name{font-weight:600;font-size:1.9rem;line-height:1.1;margin:0 0 .45rem;letter-spacing:-.01em}
@@ -184,7 +187,7 @@ mark{background:var(--mark);color:inherit;padding:0 .05em}
 }
 @media print{
   .search,.filters,.chart,.otd,.count,.r-bottom details,#peek{display:none !important}
-  .rail{position:static;max-height:none;overflow:visible}
+  .rail{position:static}
   body{font-size:11pt}
 }
 </style>
@@ -3257,6 +3260,19 @@ mark{background:var(--mark);color:inherit;padding:0 .05em}
       .then(function(){ btn.disabled = false; btn.textContent = "Send"; });
     });
   })();
+})();
+
+/* Fit the sticky rail to the window (see the .rail note in the CSS). */
+(function(){
+  var rail = document.querySelector(".rail");
+  if(!rail) return;
+  function fit(){
+    var gap = 24, h = rail.offsetHeight;
+    rail.style.top = Math.min(gap, window.innerHeight - h - gap) + "px";
+  }
+  fit();
+  window.addEventListener("resize", fit);
+  if(window.ResizeObserver) new ResizeObserver(fit).observe(rail);
 })();
 </script>
 </body>
