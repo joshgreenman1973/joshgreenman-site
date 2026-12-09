@@ -117,7 +117,8 @@
     "IBO",
     "SNAP",
     "MAGA",
-    "GOP"
+    "GOP",
+    "SHSAT"
   ],
   "skip_titles": [
     "^editors?['’]?s?\\s+note",
