@@ -39,6 +39,7 @@ import re
 import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from urllib.parse import urlparse
 
@@ -52,7 +53,8 @@ TOOL_META = os.path.join(HERE, "data", "tool-meta.json")
 SHOTS = os.path.join(HERE, "shots")
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
-SUBSTACK = "https://joshgreenman.substack.com/api/v1/archive?sort=new&limit=50"
+SUBSTACK = "https://joshgreenman.substack.com/api/v1/archive?sort=new&limit=25"
+SUBSTACK_WANT = 50          # Substack refuses limit > 25 (Dec. 2026), so page by cursor
 GHOST_KEY = "dd8e178e9ddfc883537e71dd07"
 GHOST = (
     "https://vital-city.ghost.io/ghost/api/content/posts/"
@@ -227,9 +229,21 @@ def substack_posts():
     """
     live = None
     try:
-        got = get(SUBSTACK)
-        if isinstance(got, list) and got:
-            live = got
+        got, url = [], SUBSTACK
+        while len(got) < SUBSTACK_WANT:
+            page = get(url)
+            # Older API returned a bare list; since Dec. 2026 it is
+            # {"posts": [...], "nextCursor": "..."}.
+            if isinstance(page, list):
+                got += page
+                break
+            got += page.get("posts") or []
+            cur = page.get("nextCursor")
+            if not cur or not page.get("posts"):
+                break
+            url = SUBSTACK + "&cursor=" + urllib.parse.quote(cur)
+        if got:
+            live = got[:SUBSTACK_WANT]
         else:
             sys.stderr.write("  Substack returned an empty archive\n")
     except (urllib.error.URLError, ValueError) as e:

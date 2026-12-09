@@ -1,7 +1,15 @@
 {
- "source": "https://joshgreenman.substack.com/api/v1/archive?sort=new&limit=50",
- "newest": "2026-10-30",
+ "source": "https://joshgreenman.substack.com/api/v1/archive?sort=new&limit=25",
+ "newest": "2026-12-09",
  "posts": [
+  {
+   "title": "Why Subway Violence is Different",
+   "subtitle": "Underground crime feels scarier, for some legitimate reasons.",
+   "description": "Underground crime feels scarier, for some legitimate reasons.",
+   "canonical_url": "https://joshgreenman.substack.com/p/why-subway-violence-is-different",
+   "post_date": "2026-12-09T20:01:19.279Z",
+   "type": "newsletter"
+  },
   {
    "title": "What the SHSAT Gets Wrong",
    "subtitle": "It’s fine to use tests in elite high school admissions, but they — and this exam, scored this way — shouldn’t be the only metric",
@@ -184,6 +192,70 @@
    "description": "The former governor's campaign is mostly about what he's not.",
    "canonical_url": "https://joshgreenman.substack.com/p/cuomos-coalition-of-caution",
    "post_date": "2025-07-22T13:02:47.670Z",
+   "type": "newsletter"
+  },
+  {
+   "title": "The New York City Charter Revision Commission’s Significant Sin of Omission",
+   "subtitle": "Voters should have been given a chance to vote up or down on open primaries.",
+   "description": "Voters should have been given a chance to vote up or down on open primaries.",
+   "canonical_url": "https://joshgreenman.substack.com/p/the-new-york-city-charter-revision",
+   "post_date": "2025-07-18T19:30:24.221Z",
+   "type": "newsletter"
+  },
+  {
+   "title": "Notes from Northern Ontario",
+   "subtitle": "What a small Canadian city can teach America",
+   "description": "What a small Canadian city can teach America",
+   "canonical_url": "https://joshgreenman.substack.com/p/notes-from-northern-ontario",
+   "post_date": "2025-07-15T15:02:51.172Z",
+   "type": "newsletter"
+  },
+  {
+   "title": "How is New York City doing? AI has opinions",
+   "subtitle": "I asked Perplexity, ChatGPT and other bots for their analyses.",
+   "description": "I asked Perplexity, ChatGPT and other bots for their analyses.",
+   "canonical_url": "https://joshgreenman.substack.com/p/how-is-new-york-city-doing-ai-has",
+   "post_date": "2025-07-11T18:00:43.228Z",
+   "type": "newsletter"
+  },
+  {
+   "title": "The case for Eric Adams",
+   "subtitle": "Don't scoff. The incumbent mayor has a record to run on, and much of it is quite positive.",
+   "description": "Don't scoff. The incumbent mayor has a record to run on, and much of it is quite positive.",
+   "canonical_url": "https://joshgreenman.substack.com/p/the-case-for-eric-adams",
+   "post_date": "2025-07-10T17:01:55.345Z",
+   "type": "newsletter"
+  },
+  {
+   "title": "The cheapest shots against Zohran Mamdani",
+   "subtitle": "There's plenty of legitimate criticism — and a steady stream of venom",
+   "description": "There's plenty of legitimate criticism — and a steady stream of venom",
+   "canonical_url": "https://joshgreenman.substack.com/p/the-cheapest-shots-against-zohran",
+   "post_date": "2025-07-03T19:02:11.098Z",
+   "type": "newsletter"
+  },
+  {
+   "title": "What I learned about Zohran Mamdani in two hour-long interviews",
+   "subtitle": "What Mamdani told the New York Editorial Board and the Daily News Editorial Board",
+   "description": "What Mamdani told the New York Editorial Board and the Daily News Editorial Board",
+   "canonical_url": "https://joshgreenman.substack.com/p/what-i-learned-about-zohran-mamdani",
+   "post_date": "2025-07-02T20:34:03.322Z",
+   "type": "newsletter"
+  },
+  {
+   "title": "Twenty-Seven Thoughts on Zohran Mamdani’s Democratic Primary Win",
+   "subtitle": "Some lessons learned by the upstart assemblyman's takedown of Andrew Cuomo",
+   "description": "Some lessons learned by the upstart assemblyman's takedown of Andrew Cuomo",
+   "canonical_url": "https://joshgreenman.substack.com/p/twenty-seven-thoughts-on-zohran-mamdanis",
+   "post_date": "2025-06-26T15:55:09.140Z",
+   "type": "newsletter"
+  },
+  {
+   "title": "Thoughts About Stuff",
+   "subtitle": "New York City politics, policy, culture and whatever else occurs to me.",
+   "description": "New York City politics, policy, culture and whatever else occurs to me.",
+   "canonical_url": "https://joshgreenman.substack.com/p/coming-soon",
+   "post_date": "2020-12-08T21:37:09.018Z",
    "type": "newsletter"
   }
  ]
