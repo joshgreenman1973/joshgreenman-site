@@ -199,6 +199,10 @@
   "dek": "",
   "title": "NYC Traffic Pulse"
  },
+ "https://joshgreenman1973.github.io/experiments/nyc-vs-nation/": {
+  "dek": "New York City’s jobs, unemployment and prices beside the nation’s, using only pairs of Bureau of Labor Statistics series measured the same way.",
+  "title": "New York City and the nation"
+ },
  "https://joshgreenman1973.github.io/experiments/nyc-water-infrastructure/": {
   "dek": "",
   "title": "NYC water infrastructure"
