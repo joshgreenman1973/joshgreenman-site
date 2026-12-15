@@ -59,6 +59,10 @@
   "dek": "All Through the Town: every New York City bus on a live map, with weekly speed trends by route since April 2026.",
   "title": "All Through the Town"
  },
+ "https://joshgreenman1973.github.io/experiments/nyc-caffeine-alcohol/": {
+  "dek": "What New York City spends on alcohol and coffee, when bars and coffee places are open, and how many jobs each supports.",
+  "title": "Caffeine vs. alcohol in New York City"
+ },
  "https://joshgreenman1973.github.io/experiments/nyc-camera-map/": {
   "dek": "",
   "title": "Line of Sight"
