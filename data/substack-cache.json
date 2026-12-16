@@ -1,7 +1,15 @@
 {
  "source": "https://joshgreenman.substack.com/api/v1/archive?sort=new&limit=25",
- "newest": "2026-12-09",
+ "newest": "2026-12-16",
  "posts": [
+  {
+   "title": "Vital City’s Jan. 7 event is well worth your time",
+   "subtitle": "",
+   "description": "I’m the managing editor of Vital City. We’re happy to be hosting a big event about the future of New York City featuring some great guests.",
+   "canonical_url": "https://joshgreenman.substack.com/p/vital-citys-jan-7-event-is-well-worth",
+   "post_date": "2026-12-16T13:55:03.629Z",
+   "type": "newsletter"
+  },
   {
    "title": "Why Subway Violence is Different",
    "subtitle": "Underground crime feels scarier, for some legitimate reasons.",
