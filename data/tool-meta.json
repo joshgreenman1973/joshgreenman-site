@@ -84,7 +84,7 @@
   "title": "New York City crime drop lab (experiment)"
  },
  "https://joshgreenman1973.github.io/experiments/nyc-crime-horserace/": {
-  "dek": "Complaints for the seven major felony offenses in New York City, year by year from 1993 to 2025, with 2026 so far.",
+  "dek": "Complaints for the seven major felony offenses in New York City, year by year from 1993 to 2025, with preliminary counts through Nov. 29, 2026.",
   "title": "In 1993, car theft was New York City’s most common major crime. By 2025 it ranked fourth"
  },
  "https://joshgreenman1973.github.io/experiments/nyc-crime-story/": {
@@ -244,7 +244,7 @@
   "title": "Two- and three-legged stools"
  },
  "https://joshgreenman1973.github.io/experiments/what-cities-count/": {
-  "dek": "An 82-item list of what a complete city open data system would track, checked against 31 cities. Where New York has gaps, and where every city does.",
+  "dek": "An 84-item list of what a complete city open data system would track, checked against 43 cities. Where New York has gaps, and where every city does.",
   "title": "What cities count"
  },
  "https://joshgreenman1973.github.io/experiments/world-cities-dots/": {
